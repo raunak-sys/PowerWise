@@ -1,0 +1,10 @@
+[
+  {"name": "Ceiling Fan", "watts": 75, "quantity": 4, "hours": 10, "label_kwh": 0},
+  {"name": "LED Bulb", "watts": 9, "quantity": 8, "hours": 5, "label_kwh": 0},
+  {"name": "Television", "watts": 80, "quantity": 1, "hours": 5, "label_kwh": 0},
+  {"name": "Refrigerator", "watts": 150, "quantity": 1, "hours": 24, "label_kwh": 330},
+  {"name": "Laptop", "watts": 60, "quantity": 2, "hours": 6, "label_kwh": 0},
+  {"name": "Washing Machine", "watts": 500, "quantity": 1, "hours": 1, "label_kwh": 0},
+  {"name": "Air Conditioner", "watts": 900, "quantity": 1, "hours": 6, "label_kwh": 0},
+  {"name": "Water Pump", "watts": 750, "quantity": 1, "hours": 1, "label_kwh": 0}
+]
